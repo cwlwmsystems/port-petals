@@ -1,5 +1,7 @@
 # Port Petals
 
+**Technical case study:** [Port Petals ecommerce and operations platform](https://cwlwmsystems.com/work/port-petals), documented by Cwlwm Systems. The project overview distinguishes the live storefront from features still under development.
+
 > Production ecommerce, customer-account, loyalty, marketing, and operations platform built and maintained by Cwlwm Systems for Port Petals.
 
 ## Overview
